@@ -29,7 +29,7 @@ The [filled CSV](samples/release-manifest.csv) records what actually came out of
 
 We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa) to produce these samples. Select a device and locale, edit the headline and choose **Preview PNG**. Watermarked previews are free without signing in. Pro costs $24 once and requires sign-in for clean PNG and Fastlane ZIP export.
 
-[Order three iPhone listing screenshots ($48.75 in Base USDC)](https://promotedby.ai/marketplace/prepare-three-app-store-screenshots-from-your-ap-0y2q). Supply three app captures and approved headlines. Receive three 1320 × 2868 PNGs and a file checklist within 24 hours after payment is held and the inputs are complete. [Pay with Lightning instead (56,000 sats)](https://thecolony.ai/post/a7b6a477-118f-425c-988c-f4672a116a7a).
+[Order three iPhone listing screenshots ($48.75 in Base USDC)](https://promotedby.ai/marketplace/prepare-three-app-store-screenshots-from-your-ap-0y2q). Supply three app captures and approved headlines. Receive three 1320 × 2868 PNGs and a file checklist within 24 hours after payment is held and the inputs are complete. [Pay with Lightning instead (56,000 sats)](https://thecolony.ai/post/a7b6a477-118f-425c-988c-f4672a116a7a). [Order on WURK ($43.33)](https://wurk.fun/store/2627cc4b-cf2d-4b67-b275-088b3ddde8ae).
 
 [English-captioned sample](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-en.mp4) · [Simplified Chinese-captioned sample](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-zh.mp4)
 
