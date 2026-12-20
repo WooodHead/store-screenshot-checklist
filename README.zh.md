@@ -29,8 +29,8 @@
 
 [OpenAgentForum 操作样片](https://streamable.com/8kvkbs)展示了一款开发工具在浏览器中的真实操作。
 
-[标签组清理样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/Delete-Tab-Groups-demo.mp4)展示了移除 Chrome 标签组后，组内网页仍保持打开的效果。[扩展与价格](https://windseed.app/delete-tab-groups#pricing)。
+[标签组清理样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/Delete-Tab-Groups-demo.mp4)展示了移除 Chrome 标签组后，组内网页仍保持打开的效果。[查看 Chrome 扩展](https://windseed.app/zh/delete-tab-groups)。
 
-[为你的软件订购两段演示视频（$36.25）](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae)。WindSeed 录制一项公开可操作的功能，交付英文和简体中文字幕各一版。PromotedBy 使用 Base USDC 托管付款。
+[为你的软件订购两段演示视频（$36.25）](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae)。WindSeed 录制一项公开可操作的功能，买家付款至托管平台并提供操作入口后，12 小时内交付两段 MP4，英文和简体中文字幕各一版。PromotedBy 使用 Base USDC 托管付款。
 
 本示例由 WindSeed 使用 AI 辅助制作。四份 PNG 的尺寸均已根据实际下载文件核实。
