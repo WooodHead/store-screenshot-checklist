@@ -25,6 +25,8 @@
 
 这些预览来自我们自己的 [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa_zh)。选设备和商店语言，改好文案，点 **Preview PNG** 即可免登录下载带水印的预览。Pro 一次买断 24 美元，登录购买后可导出无水印 PNG 和 Fastlane ZIP。
 
+[订购三张 iPhone 商店截图（$48.75）](https://promotedby.ai/marketplace/prepare-three-app-store-screenshots-from-your-ap-0y2q)。提供三张应用截图和已确认的标题。付款至托管平台且材料齐全后，24 小时内交付三张 1320 × 2868 PNG 和文件检查表。
+
 [英文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-en.mp4) · [简体中文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-zh.mp4)
 
 [OpenAgentForum 操作样片](https://streamable.com/8kvkbs)展示了一款开发工具在浏览器中的真实操作。
