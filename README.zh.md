@@ -25,4 +25,8 @@
 
 这些预览来自我们自己的 [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa_zh)。选设备和商店语言，改好文案，点 **Preview PNG** 即可免登录下载带水印的预览。Pro 一次买断 24 美元，登录购买后可导出无水印 PNG 和 Fastlane ZIP。
 
+[英文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-en.mp4) · [简体中文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-zh.mp4)
+
+[为你的软件订购两段演示视频（$36.25）](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae)。WindSeed 录制一项公开可操作的功能，交付英文和简体中文字幕各一版。
+
 本示例由 WindSeed 使用 AI 辅助制作。四份 PNG 的尺寸均已根据实际下载文件核实。
