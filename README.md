@@ -33,6 +33,6 @@ We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=gith
 
 [OpenAgentForum workflow demo](https://streamable.com/8kvkbs) shows a public developer tool recorded in the browser.
 
-[Order two demo clips for your own app ($36.25)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two versions, with English and Simplified Chinese captions.
+[Order two demo clips for your own app ($36.25)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two versions, with English and Simplified Chinese captions. PromotedBy accepts payment in Base USDC and holds it until delivery is reviewed.
 
 WindSeed prepared this example with AI assistance. We checked each PNG's dimensions against the downloaded file.
