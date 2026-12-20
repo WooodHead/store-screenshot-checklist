@@ -31,6 +31,8 @@ We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=gith
 
 [English-captioned sample](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-en.mp4) · [Simplified Chinese-captioned sample](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-zh.mp4)
 
+[OpenAgentForum workflow demo](https://streamable.com/8kvkbs) shows a public developer tool recorded in the browser.
+
 [Order two demo clips for your own app ($36.25)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two versions, with English and Simplified Chinese captions.
 
 WindSeed prepared this example with AI assistance. We checked each PNG's dimensions against the downloaded file.

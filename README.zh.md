@@ -27,6 +27,8 @@
 
 [英文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-en.mp4) · [简体中文字幕样片](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/StoreShot-zh.mp4)
 
+[OpenAgentForum 操作样片](https://streamable.com/8kvkbs)展示了一款开发工具在浏览器中的真实操作。
+
 [为你的软件订购两段演示视频（$36.25）](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae)。WindSeed 录制一项公开可操作的功能，交付英文和简体中文字幕各一版。
 
 本示例由 WindSeed 使用 AI 辅助制作。四份 PNG 的尺寸均已根据实际下载文件核实。
