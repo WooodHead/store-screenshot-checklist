@@ -1,0 +1,5 @@
+export_id,sample_only,filename,width_px,height_px,device_preset,store_locale,copy_language,manual_translation_required,demo_placeholder_content,watermark_status,text_review_notes,reviewer,status
+export0,true,en-US_01_iphone69_preview.png,1320,2868,"iPhone 6.9""",en-US,en-US,false,true,watermarked_preview,Replace the sample figures and app images. Check title wrapping.,,Hold for clean export
+export1,true,ja_01_ipadPro129_preview.png,2064,2752,"iPad 13""",ja,en-US,true,true,watermarked_preview,Translate the English text into Japanese and repeat the layout review.,,Hold for translation
+export2,true,zh-Hans_01_playPhone_preview.png,1080,1920,Play Phone,zh-Hans,en-US,true,true,watermarked_preview,Translate into Simplified Chinese. Check for clipping at the sides.,,Hold for translation
+export3,true,fr-FR_01_featureGraphic_preview.png,1024,500,Feature Graphic,fr-FR,en-US,true,true,watermarked_preview,Translate into French. Check the landscape crop against the preview.,,Hold for translation

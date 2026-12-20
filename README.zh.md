@@ -1,0 +1,28 @@
+# App Store 和 Google Play 上架图片检查表
+
+[English](README.md) · [下载完整资料包](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/store-screenshot-checklist.zip) · [空白 CSV](release-template.csv) · [填写示例](samples/release-manifest.csv)
+
+打开[这张 iPad 预览图](samples/ja_01_ipadPro129_preview.png)。文件名带有日语标签 ja，图上的标题却还是英文。如果只按文件名分目录，这个错误很容易漏掉。
+
+## 提交前检查
+
+1. 把 CSV 导入表格，先填版本号，再按实际发布地区改语言标签。每个文件占一行。
+2. 打开最终图片，查看实际像素。根据设备和展示位置，核对 [Apple 官方尺寸表](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/)和 [Google Play 素材要求](https://support.google.com/googleplay/android-developer/answer/9866151?hl=zh-Hans)。
+3. 分两列填写商店语言和画面文字的实际语言。逐项看标题、按钮、日期和单位。
+4. 手机上看一次标题换行。横图再看一次裁切范围，重要内容留在安全区域内。
+5. 换掉演示数据和带水印的预览文件。交付前重新打开成品目录，核对后填写检查人和发布状态。
+
+## 四个真实导出示例
+
+下面是本次使用的四种尺寸。请按自己应用的设备、地区和素材类型选择。
+
+- [iPhone 英文图](samples/en-US_01_iphone69_preview.png)为 1320 × 2868。还要替换演示数据。
+- [iPad 日语标签图](samples/ja_01_ipadPro129_preview.png)为 2064 × 2752。画面仍需翻译。
+- [Google Play 手机图](samples/zh-Hans_01_playPhone_preview.png)为 1080 × 1920。换成简体中文后要再查换行。
+- [Google Play 置顶大图](samples/fr-FR_01_featureGraphic_preview.png)为 1024 × 500。换成法语后要再查横图裁切。
+
+## 试一下同样的导出
+
+这些预览来自我们自己的 [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa_zh)。选设备和商店语言，改好文案，点 **Preview PNG** 即可免登录下载带水印的预览。Pro 一次买断 24 美元，登录购买后可导出无水印 PNG 和 Fastlane ZIP。
+
+本示例由 WindSeed 使用 AI 辅助制作。四份 PNG 的尺寸均已根据实际下载文件核实。

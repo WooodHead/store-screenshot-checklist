@@ -1,0 +1,32 @@
+# App Store and Google Play screenshot checklist
+
+[中文版](README.zh.md) · [Blank CSV](release-template.csv) · [Four example files](samples/) · [Download the full handoff](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/store-screenshot-checklist.zip)
+
+The [Japanese iPad preview](samples/ja_01_ipadPro129_preview.png) has a Japanese filename and an English headline. A release script can put it in the right folder and still ship the wrong language.
+
+Use this checklist when the designer hands screenshots to the person preparing the store listing. The four examples show what to catch before upload. All four contain demo data and a preview watermark.
+
+## Review a build
+
+1. Copy [release-template.csv](release-template.csv) into a spreadsheet. Set the build number and keep one row per final asset. Edit the example locale tags to match your release.
+2. Open each file. Record the pixel dimensions from the file itself. Check the listing slot in [App Store Connect](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications/) or [Google Play Console](https://support.google.com/googleplay/android-developer/answer/9866151?hl=en).
+3. Compare the store locale with the words in the image, including tabs, buttons and units. Save these in separate columns. A filename alone cannot establish the language.
+4. Check long text at phone size. For a landscape feature graphic, inspect the crop again. Keep essential content away from the edges.
+5. Replace test data and previews with the approved production files. Open the final folder and review it again before assigning a reviewer and setting the status to ready.
+
+## Worked example
+
+The [filled CSV](samples/release-manifest.csv) records what actually came out of the editor. These are example exports. Stores accept different sizes depending on device and placement.
+
+| Preview | Pixels | What needs attention |
+| --- | --- | --- |
+| [iPhone · en-US](samples/en-US_01_iphone69_preview.png) | 1320 × 2868 | Replace the placeholder content and check the headline wrap. |
+| [iPad · ja](samples/ja_01_ipadPro129_preview.png) | 2064 × 2752 | The headline still needs Japanese copy. |
+| [Play phone · zh-Hans](samples/zh-Hans_01_playPhone_preview.png) | 1080 × 1920 | Check the Simplified Chinese translation after reflow. |
+| [Play feature graphic · fr-FR](samples/fr-FR_01_featureGraphic_preview.png) | 1024 × 500 | Translate the text and check the new crop. |
+
+## Try the same export
+
+We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa) to produce these samples. Select a device and locale, edit the headline and choose **Preview PNG**. Watermarked previews are free without signing in. Pro costs $24 once and requires sign-in for clean PNG and Fastlane ZIP export.
+
+WindSeed prepared this example with AI assistance. We checked each PNG's dimensions against the downloaded file.

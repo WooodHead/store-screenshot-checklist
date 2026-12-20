@@ -1,0 +1,5 @@
+build,store,filename,width_px,height_px,store_locale,copy_language,preview_or_clean,copy_checked,image_checked,reviewer,status,next_action
+,App Store,,,,en-US,,,,,,To review,
+,App Store,,,,ja,,,,,,To review,
+,Google Play,,,,zh-Hans,,,,,,To review,
+,Google Play,,,,fr-FR,,,,,,To review,
