@@ -29,4 +29,6 @@ The [filled CSV](samples/release-manifest.csv) records what actually came out of
 
 We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=github&utm_medium=release_guide&utm_campaign=screenshot_qa) to produce these samples. Select a device and locale, edit the headline and choose **Preview PNG**. Watermarked previews are free without signing in. Pro costs $24 once and requires sign-in for clean PNG and Fastlane ZIP export.
 
+[Order two demo clips for your own app ($29)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two versions, with English and Simplified Chinese captions.
+
 WindSeed prepared this example with AI assistance. We checked each PNG's dimensions against the downloaded file.
