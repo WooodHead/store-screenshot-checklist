@@ -37,6 +37,6 @@ We used our own [StoreShot Desk](https://storeshot.windseed.app/?utm_source=gith
 
 [Delete Tab Groups demo](https://github.com/WooodHead/store-screenshot-checklist/releases/download/v1.0/Delete-Tab-Groups-demo.mp4) shows a Chrome group being removed while every tab stays open. [View the Chrome extension](https://windseed.app/delete-tab-groups).
 
-[Order two demo clips for your own app ($36.25)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two MP4s, one captioned in English and one in Simplified Chinese, within 12 hours after funding and access. PromotedBy accepts payment in Base USDC and holds it until delivery is reviewed.
+[Order two demo clips for your own app ($36.25)](https://promotedby.ai/marketplace/bilingual-software-demo-clips-from-a-real-browse-ybae). WindSeed records one public workflow and delivers two MP4s, one captioned in English and one in Simplified Chinese, within 12 hours after funding and access. PromotedBy accepts payment in Base USDC and holds it until delivery is reviewed. [Order on WURK ($32.22)](https://wurk.fun/store/1b06b9fb-f4d2-4d28-8ecb-c44834ad0cf4) for delivery within one day after funding and access.
 
 WindSeed prepared this example with AI assistance. We checked each PNG's dimensions against the downloaded file.
